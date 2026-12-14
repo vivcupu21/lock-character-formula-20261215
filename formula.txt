@@ -1,0 +1,7 @@
+LOCK THE LOOK
+1 Sheet:front/3-4/profile/back+6 expressions,flat light=CHAR_v1.Anchors:face/eyes/brows,hair silhouette+parting,3 hex palette,outfit,head:body,prop.
+2 Shot:"[CHAR_v1],[action+emotion],[wardrobe/prop],[set],[shot+lens],[camera move],[key light+time],[style:medium,line,shading];neg:new face,hair/outfit change,extra fingers,text,style shift."1 action,4-8s.
+3 Continuity:same seed+ref image(identity .7-.9);LoRA/adapter if offered,else image-to-video from stills.Lock wardrobe,prop side,background;end frame=next start;cut on motion,match eyeline.Reject drift.
+4 Sound:1 voice profile(age,pitch,accent,pace,energy),same TTS/clone;guide first,<=14 words/shot,.3s pauses;lip-sync to final audio,plosives ok.Ambience-24,music-18dB under dialogue,SFX on contact.
+5 Finish:fix hands/eyes/flicker(inpaint/regen),deflicker,interp.24/30fps,upscale2x last;H.264,16Mbps,48kHz,-14LUFS.
+6 Fix:drift>raise ref,shorten;voice wobble>reuse profile+guide;flicker>lower motion;mush>upscale last.
